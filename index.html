@@ -1,0 +1,1352 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L'Étoile Artisan Bakery & Cake Studio | Handcrafted Happiness Every Day</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Premium luxury artisan bakery & custom cake shop. Handcrafted gourmet cakes, fresh morning bakes, wedding cakes, pastries, and signature desserts baked fresh daily with pure organic ingredients.">
+  <meta name="keywords" content="bakery, cake shop, custom cakes, wedding cakes, artisan bakery, fresh bakes, cupcakes, pastries, desserts">
+  <meta name="author" content="L'Étoile Artisan Bakery">
+
+  <!-- Open Graph / Social Media Meta -->
+  <meta property="og:title" content="L'Étoile Artisan Bakery & Cake Studio">
+  <meta property="og:description" content="Freshly baked happiness every day. Order custom artisan cakes, pastries & gourmet bakes.">
+  <meta property="og:image" content="image/344.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Playfair Display & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Swiper.js CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- GLightbox CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+
+  <!-- AOS Scroll Animations CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       NAVIGATION BAR
+       ========================================== -->
+  <nav class="navbar navbar-expand-xl navbar-bakery">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-logo" href="#hero">
+        <div class="logo-icon">
+          <i class="fa-solid fa-cake-candles"></i>
+        </div>
+        <div class="logo-text">
+          L'Étoile <span>Bakery</span>
+        </div>
+      </a>
+
+      <!-- Mobile/Tablet Hamburger Toggler Button -->
+      <button class="navbar-toggler border-0 shadow-none text-chocolate ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#bakeryNavbar" aria-controls="bakeryNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars-staggered fs-2"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="bakeryNavbar">
+        <ul class="navbar-menu navbar-nav mx-auto mb-3 mb-xl-0">
+          <li class="nav-item"><a class="nav-link nav-link-custom active" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="#categories">Cakes</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="#seasonal">Seasonal</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="#testimonials">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Right Side Controls (Inside Hamburger Menu on Mobile/Tablet, Right Aligned on Desktop) -->
+        <div class="nav-actions-wrapper d-flex align-items-center justify-content-center gap-3 pt-2 pt-xl-0">
+          <!-- Dark/Light Theme Switcher -->
+          <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle dark mode" title="Toggle Dark/Light Mode">
+            <i class="fa-solid fa-moon" id="themeIcon"></i>
+          </button>
+
+          <!-- RTL Text Direction Switcher -->
+          <button type="button" class="theme-toggle-btn" id="rtlToggleBtn" aria-label="Toggle RTL direction" title="Toggle RTL Layout">
+            <i class="fa-solid fa-right-left" id="rtlIcon"></i>
+          </button>
+
+          <!-- Navbar Order Now CTA Button -->
+          <a href="#custom-orders" class="btn btn-bakery-primary">
+            <i class="fa-solid fa-crown"></i> Order Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       1. HERO SECTION (WITH THREE.JS 3D CANVAS)
+       ========================================== -->
+  <section id="hero" class="hero-section">
+    <div class="hero-bg-glow"></div>
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <!-- Left Hero Content -->
+        <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span>Oven Fresh Batch Ready at 12:00 PM</span>
+          </div>
+          <h1 class="hero-title">
+            Freshly Baked <br>
+            <span class="italic-gold">Happiness Every Day</span>
+          </h1>
+          <p class="hero-lead">
+            Welcome to L'Étoile — an award-winning boutique artisan bakery crafting luxury custom cakes, delicate French pastries, and warm morning bakes using 100% pure Belgian chocolate and organic Madagascar vanilla.
+          </p>
+
+          <div class="d-flex flex-wrap align-items-center gap-3">
+            <a href="#custom-orders" class="btn btn-bakery-primary">
+              <i class="fa-solid fa-wand-magic-sparkles"></i> Order Custom Cake
+            </a>
+            <a href="#categories" class="btn btn-bakery-secondary">
+              <i class="fa-solid fa-utensils"></i> Explore Full Menu
+            </a>
+          </div>
+
+          <!-- Hero Metrics -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h4>100%</h4>
+              <p>Handcrafted Daily</p>
+            </div>
+            <div class="stat-item">
+              <h4>15k+</h4>
+              <p>Happy Bakes Delivered</p>
+            </div>
+            <div class="stat-item">
+              <h4>4.9 ★</h4>
+              <p>Over 2,500 Reviews</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero 3D Interactive Canvas -->
+        <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+          <div class="hero-canvas-container" id="hero3dCanvasContainer">
+            <canvas id="hero3dCanvas"></canvas>
+            <div class="hero-3d-badge">
+              <div class="badge-icon"><i class="fa-solid fa-arrows-spin"></i></div>
+              <div>
+                <strong class="d-block text-chocolate">Interactive 3D Cake Studio</strong>
+                <small class="text-muted">Drag or move mouse to inspect 360° details</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       2. WHY CHOOSE US (ARTISAN DISTINCTION)
+       ========================================== -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle"><i class="fa-solid fa-wheat-awn"></i> Artisan Tradition</span>
+        <h2 class="section-title">Why Connoisseurs Choose Us</h2>
+        <p class="section-desc">We combine centuries-old European baking techniques with modern culinary artistry to create unmatched flavor profiles and breathtaking designs.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass-card feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-seedling"></i>
+            </div>
+            <h3>100% Fresh Ingredients</h3>
+            <p>We source pure Irish butter, organic free-range eggs, single-origin cacao, and fresh seasonal berries daily without preservatives.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="glass-card feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-hands-holding-circle"></i>
+            </div>
+            <h3>Handmade Daily</h3>
+            <p>Every single croissant, loaf, and cake tier is rolled, folded, and baked fresh every dawn by our master pastry chefs.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="glass-card feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <h3>Premium Luxury Quality</h3>
+            <p>Uncompromising commitment to taste and texture, crafted to turn life's milestone celebrations into unforgettable memories.</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="glass-card feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-palette"></i>
+            </div>
+            <h3>Bespoke Custom Designs</h3>
+            <p>From opulent 5-tier wedding bakes to delicate hand-painted floral sugar work, we bring your wildest sweet imaginations to life.</p>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+          <div class="glass-card feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <h3>Same-Day Express Pickup</h3>
+            <p>Need a last-minute celebration cake? Choose from our daily fresh signature bakes ready for rapid pickup or temperature-controlled delivery.</p>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="600">
+          <div class="glass-card feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <h3>Local Family-Owned</h3>
+            <p>Proudly serving our local community with warmth, love, and passion for over two decades with authentic family recipes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       3. CAKE CATEGORIES (FILTERABLE GRID)
+       ========================================== -->
+  <section id="categories" class="bg-surface">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle"><i class="fa-solid fa-cake-candles"></i> Curated Selections</span>
+        <h2 class="section-title">Explore Cake Categories</h2>
+        <p class="section-desc">Discover our comprehensive collection of handcrafted bakes designed for every special occasion.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-tabs" data-aos="fade-up">
+        <button class="filter-btn active" data-filter="all">All Bakes</button>
+        <button class="filter-btn" data-filter="birthday">Birthday Cakes</button>
+        <button class="filter-btn" data-filter="wedding">Wedding & Anniversary</button>
+        <button class="filter-btn" data-filter="kids">Kids Themes</button>
+        <button class="filter-btn" data-filter="pastries">Cupcakes & Pastries</button>
+        <button class="filter-btn" data-filter="desserts">Cookies, Donuts & More</button>
+      </div>
+
+      <!-- Categories Product Grid -->
+      <div class="row g-4" id="categoriesGrid">
+        <!-- 1. Birthday Cakes -->
+        <div class="col-md-6 col-lg-4 category-filterable-item birthday" data-aos="fade-up">
+          <div class="category-card">
+            <div class="category-img-wrap">
+              <img src="image/11.jpg" alt="Birthday Cakes" loading="lazy">
+              <span class="category-price-tag">From $45</span>
+            </div>
+            <div class="category-body">
+              <h4>Birthday Celebration Cakes</h4>
+              <p>Vibrant, decadent multi-layer cakes decorated with sprinkles, macarons, and custom chocolate plaques.</p>
+              <a href="#custom-orders" class="btn btn-bakery-secondary w-100 mt-auto">Order Custom Birthday Cake</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Wedding Cakes -->
+        <div class="col-md-6 col-lg-4 category-filterable-item wedding" data-aos="fade-up" data-aos-delay="100">
+          <div class="category-card">
+            <div class="category-img-wrap">
+              <img src="image/344.jpg" alt="Wedding Cakes" loading="lazy">
+              <span class="category-price-tag">From $150</span>
+            </div>
+            <div class="category-body">
+              <h4>Luxury Wedding Cakes</h4>
+              <p>Opulent multi-tiered masterpieces adorned with delicate sugar flowers, edible gold leaf, and velvet buttercream.</p>
+              <a href="#custom-orders" class="btn btn-bakery-secondary w-100 mt-auto">Schedule Wedding Tasting</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Anniversary Cakes -->
+        <div class="col-md-6 col-lg-4 category-filterable-item wedding" data-aos="fade-up" data-aos-delay="200">
+          <div class="category-card">
+            <div class="category-img-wrap">
+              <img src="image/3.jpg" alt="Anniversary Cakes" loading="lazy">
+              <span class="category-price-tag">From $60</span>
+            </div>
+            <div class="category-body">
+              <h4>Anniversary Cakes</h4>
+              <p>Romantic heart shapes and elegant drip cakes infused with champagne mousse and fresh strawberries.</p>
+              <a href="#custom-orders" class="btn btn-bakery-secondary w-100 mt-auto">Customize Anniversary Bake</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Kids Theme Cakes -->
+        <div class="col-md-6 col-lg-4 category-filterable-item kids" data-aos="fade-up" data-aos-delay="300">
+          <div class="category-card">
+            <div class="category-img-wrap">
+              <img src="image/2.jpg" alt="Kids Theme Cakes" loading="lazy">
+              <span class="category-price-tag">From $55</span>
+            </div>
+            <div class="category-body">
+              <h4>Kids Theme & Cartoon Cakes</h4>
+              <p>Playful character sculpts, magical unicorns, and fantasy adventure theme cakes filled with sweet joy.</p>
+              <a href="#custom-orders" class="btn btn-bakery-secondary w-100 mt-auto">Design Kids Theme Cake</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Cupcakes -->
+        <div class="col-md-6 col-lg-4 category-filterable-item pastries" data-aos="fade-up" data-aos-delay="400">
+          <div class="category-card">
+            <div class="category-img-wrap">
+              <img src="image/4.jpg" alt="Artisan Cupcakes" loading="lazy">
+              <span class="category-price-tag">From $24 / Dozen</span>
+            </div>
+            <div class="category-body">
+              <h4>Gourmet Artisan Cupcakes</h4>
+              <p>Fluffy sponge cupcakes crowned with Swiss meringue buttercream, salted caramel, and berry compote.</p>
+              <a href="#contact" class="btn btn-bakery-secondary w-100 mt-auto">Order Cupcake Box</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. French Pastries -->
+        <div class="col-md-6 col-lg-4 category-filterable-item pastries" data-aos="fade-up" data-aos-delay="500">
+          <div class="category-card">
+            <div class="category-img-wrap">
+              <img src="image/5.jpg" alt="French Pastries" loading="lazy">
+              <span class="category-price-tag">From $6.50 each</span>
+            </div>
+            <div class="category-body">
+              <h4>Fine French Pastries</h4>
+              <p>Hand-laminated butter croissants, pain au chocolat, fruit tarts, eclairs, and delicate mille-feuille.</p>
+              <a href="#contact" class="btn btn-bakery-secondary w-100 mt-auto">View Pastry Selection</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Brownies & Fudges -->
+        <div class="col-md-6 col-lg-4 category-filterable-item desserts" data-aos="fade-up" data-aos-delay="600">
+          <div class="category-card">
+            <div class="category-img-wrap">
+              <img src="image/6.jpg" alt="Fudge Brownies" loading="lazy">
+              <span class="category-price-tag">From $18 / Box</span>
+            </div>
+            <div class="category-body">
+              <h4>Belgian Chocolate Brownies</h4>
+              <p>Ultra-fudgy dark chocolate brownies with crackly tops, swirled with Nutella and sea salt caramel.</p>
+              <a href="#contact" class="btn btn-bakery-secondary w-100 mt-auto">Order Brownie Gift Box</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Artisanal Cookies -->
+        <div class="col-md-6 col-lg-4 category-filterable-item desserts" data-aos="fade-up" data-aos-delay="700">
+          <div class="category-card">
+            <div class="category-img-wrap">
+              <img src="image/7.jpg" alt="Artisanal Cookies" loading="lazy">
+              <span class="category-price-tag">From $15 / Pack</span>
+            </div>
+            <div class="category-body">
+              <h4>NYC Style Stuffed Cookies</h4>
+              <p>Thick, gooey giant cookies stuffed with melted choc chunks, pistachios, and biscoff cream center.</p>
+              <a href="#contact" class="btn btn-bakery-secondary w-100 mt-auto">Order Cookie Pack</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Gourmet Donuts -->
+        <div class="col-md-6 col-lg-4 category-filterable-item desserts" data-aos="fade-up" data-aos-delay="800">
+          <div class="category-card">
+            <div class="category-img-wrap">
+              <img src="image/8.jpg" alt="Gourmet Donuts" loading="lazy">
+              <span class="category-price-tag">From $20 / Half Dozen</span>
+            </div>
+            <div class="category-body">
+              <h4>Hand-Dipped Glazed Donuts</h4>
+              <p>Brioche dough donuts filled with vanilla bean pastry cream and glazed with ruby chocolate.</p>
+              <a href="#contact" class="btn btn-bakery-secondary w-100 mt-auto">Order Donut Box</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. New York Cheesecakes -->
+        <div class="col-md-6 col-lg-4 category-filterable-item birthday" data-aos="fade-up" data-aos-delay="900">
+          <div class="category-card">
+            <div class="category-img-wrap">
+              <img src="image/112.jpg" alt="New York Cheesecakes" loading="lazy">
+              <span class="category-price-tag">From $48</span>
+            </div>
+            <div class="category-body">
+              <h4>Baked New York Cheesecakes</h4>
+              <p>Rich, velvety cheesecake on graham crust topped with wild blueberry glaze or Basque burnt finish.</p>
+              <a href="#custom-orders" class="btn btn-bakery-secondary w-100 mt-auto">Order Full Cheesecake</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       4. DAILY FRESH BAKE MENU & COUNTDOWN TIMER
+       ========================================== -->
+  <section id="fresh-bakes">
+    <div class="container">
+      <!-- Fresh Oven Banner -->
+      <div class="fresh-menu-banner" data-aos="zoom-in">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6 text-center text-lg-start">
+            <span class="badge badge-fresh mb-2"><i class="fa-solid fa-fire"></i> Live From Oven</span>
+            <h3 class="font-heading fs-2 text-chocolate mb-2">Next Hot Batch Coming Out In</h3>
+            <p class="text-muted mb-0">Visit our bakery counter for warm, steamy croissants & loaves straight off the tray.</p>
+          </div>
+          <div class="col-lg-6">
+            <div class="timer-box">
+              <div class="timer-unit">
+                <div class="timer-num" id="timerHours">02</div>
+                <div class="timer-label">Hours</div>
+              </div>
+              <span class="fs-3 fw-bold text-caramel">:</span>
+              <div class="timer-unit">
+                <div class="timer-num" id="timerMins">45</div>
+                <div class="timer-label">Mins</div>
+              </div>
+              <span class="fs-3 fw-bold text-caramel">:</span>
+              <div class="timer-unit">
+                <div class="timer-num" id="timerSecs">18</div>
+                <div class="timer-label">Secs</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle"><i class="fa-solid fa-bread-slice"></i> Today's Special Counter</span>
+        <h2 class="section-title">Daily Fresh Bake Menu</h2>
+        <p class="section-desc">Baked this morning at 5:00 AM. Available until sold out!</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Item 1 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="fresh-item-card">
+            <img src="image/32.jpg" alt="Butter Croissant" class="fresh-item-img" loading="lazy">
+            <div class="fresh-item-info">
+              <div class="d-flex justify-content-between align-items-start">
+                <h5>French Butter Croissant</h5>
+                <span class="badge badge-fresh">Fresh Today</span>
+              </div>
+              <p class="text-muted small mb-2">Flaky 81-layer golden butter pastry.</p>
+              <div class="fresh-item-price">$4.20</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="fresh-item-card">
+            <img src="image/23.jpg" alt="Sourdough Loaf" class="fresh-item-img" loading="lazy">
+            <div class="fresh-item-info">
+              <div class="d-flex justify-content-between align-items-start">
+                <h5>Artisan Sourdough</h5>
+                <span class="badge badge-bestseller">Best Seller</span>
+              </div>
+              <p class="text-muted small mb-2">36-hr naturally fermented sourdough.</p>
+              <div class="fresh-item-price">$8.50</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="fresh-item-card">
+            <img src="image/322.jpg" alt="Cinnamon Roll" class="fresh-item-img" loading="lazy">
+            <div class="fresh-item-info">
+              <div class="d-flex justify-content-between align-items-start">
+                <h5>Brioche Cinnamon Roll</h5>
+                <span class="badge badge-limited">Limited Stock</span>
+              </div>
+              <p class="text-muted small mb-2">Topped with warm cream cheese glaze.</p>
+              <div class="fresh-item-price">$5.80</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="fresh-item-card">
+            <img src="image/3222.jpg" alt="Pain Au Chocolat" class="fresh-item-img" loading="lazy">
+            <div class="fresh-item-info">
+              <div class="d-flex justify-content-between align-items-start">
+                <h5>Pain Au Chocolat</h5>
+                <span class="badge badge-fresh">Fresh Today</span>
+              </div>
+              <p class="text-muted small mb-2">Filled with twin dark Valrhona bars.</p>
+              <div class="fresh-item-price">$4.80</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+          <div class="fresh-item-card">
+            <img src="image/aacasd.jpg" alt="Pistachio Danishes" class="fresh-item-img" loading="lazy">
+            <div class="fresh-item-info">
+              <div class="d-flex justify-content-between align-items-start">
+                <h5>Pistachio Tart Denmark</h5>
+                <span class="badge badge-bestseller">Best Seller</span>
+              </div>
+              <p class="text-muted small mb-2">Crushed Sicilian pistachios & custard.</p>
+              <div class="fresh-item-price">$6.20</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="600">
+          <div class="fresh-item-card">
+            <img src="image/acscsacc.jpg" alt="Almond Tart" class="fresh-item-img" loading="lazy">
+            <div class="fresh-item-info">
+              <div class="d-flex justify-content-between align-items-start">
+                <h5>Almond Frangipane</h5>
+                <span class="badge badge-soldout">Sold Out</span>
+              </div>
+              <p class="text-muted small mb-2">Golden roasted almonds & powdered sugar.</p>
+              <div class="fresh-item-price">$5.50</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       5. SIGNATURE CAKES SHOWCASE
+       ========================================== -->
+  <section id="signature" class="bg-surface">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle"><i class="fa-solid fa-gem"></i> Masterpiece Bakes</span>
+        <h2 class="section-title">Our Signature Collection</h2>
+        <p class="section-desc">Our executive head baker's personal award-winning creations loved across the city.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Signature 1 -->
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="signature-card">
+            <div class="signature-img-container">
+              <img src="image/ascadsc.jpg" alt="Royal Velvet Truffle Cake" loading="lazy">
+            </div>
+            <div class="signature-content">
+              <span class="flavor-pill">Dark Belgian Chocolate & Sea Salt</span>
+              <h4>The Royal Velvet Truffle</h4>
+              <p class="text-muted">Six layers of moist cacao sponge soaked in espresso liqueur, layered with 70% dark chocolate ganache and gold dust.</p>
+              <div class="d-flex justify-content-between align-items-center mt-4">
+                <div>
+                  <small class="text-muted d-block">Starting From</small>
+                  <span class="fs-4 fw-bold text-caramel">$65.00</span>
+                </div>
+                <a href="#custom-orders" class="btn btn-bakery-primary btn-sm">Order This Cake</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Signature 2 -->
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="signature-card">
+            <div class="signature-img-container">
+              <img src="image/ascsdcsd.jpg" alt="Berry Blossom Vanilla Cake" loading="lazy">
+            </div>
+            <div class="signature-content">
+              <span class="flavor-pill">Madagascar Vanilla & Fresh Raspberries</span>
+              <h4>Chantilly Berry Blossom</h4>
+              <p class="text-muted">Light chiffon sponge infused with orange blossom water, whipped mascarpone cream, and organic fresh garden berries.</p>
+              <div class="d-flex justify-content-between align-items-center mt-4">
+                <div>
+                  <small class="text-muted d-block">Starting From</small>
+                  <span class="fs-4 fw-bold text-caramel">$58.00</span>
+                </div>
+                <a href="#custom-orders" class="btn btn-bakery-primary btn-sm">Order This Cake</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Signature 3 -->
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="signature-card">
+            <div class="signature-img-container">
+              <img src="image/cac.jpg" alt="Caramel Biscoff Crunch Cake" loading="lazy">
+            </div>
+            <div class="signature-content">
+              <span class="flavor-pill">Salted Caramel & Lotus Biscoff</span>
+              <h4>Golden Biscoff Deluxe</h4>
+              <p class="text-muted">Brown sugar sponge layered with caramel fudge sauce, crushed Biscoff cookies, and silky Swiss meringue frosting.</p>
+              <div class="d-flex justify-content-between align-items-center mt-4">
+                <div>
+                  <small class="text-muted d-block">Starting From</small>
+                  <span class="fs-4 fw-bold text-caramel">$62.00</span>
+                </div>
+                <a href="#custom-orders" class="btn btn-bakery-primary btn-sm">Order This Cake</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       6. CUSTOM CAKE STUDIO & PRICE CALCULATOR
+       ========================================== -->
+  <section id="custom-orders">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle"><i class="fa-solid fa-sliders"></i> Interactive Studio</span>
+        <h2 class="section-title">Design Your Custom Cake</h2>
+        <p class="section-desc">Select your desired cake tier, size, sponge flavors, and luxury finishes to calculate your instant price estimate.</p>
+      </div>
+
+      <div class="builder-box" data-aos="fade-up">
+        <form id="cakeCalcForm">
+          <div class="row g-4">
+            <!-- Left Side Selectors -->
+            <div class="col-lg-8">
+              
+              <!-- 1. Select Tier -->
+              <div class="option-group-title"><i class="fa-solid fa-layer-group"></i> 1. Choose Number of Tiers</div>
+              <div class="selector-grid">
+                <div class="selector-item">
+                  <input type="radio" name="cakeTier" id="tier1" value="0" checked>
+                  <label for="tier1" class="selector-label">
+                    <i class="fa-solid fa-1"></i> Single Tier
+                  </label>
+                </div>
+                <div class="selector-item">
+                  <input type="radio" name="cakeTier" id="tier2" value="35">
+                  <label for="tier2" class="selector-label">
+                    <i class="fa-solid fa-2"></i> 2-Tiered Cake
+                  </label>
+                </div>
+                <div class="selector-item">
+                  <input type="radio" name="cakeTier" id="tier3" value="85">
+                  <label for="tier3" class="selector-label">
+                    <i class="fa-solid fa-3"></i> 3-Tier Luxury
+                  </label>
+                </div>
+              </div>
+
+              <!-- 2. Select Weight / Servings -->
+              <div class="option-group-title"><i class="fa-solid fa-scale-balanced"></i> 2. Select Cake Weight / Servings</div>
+              <div class="selector-grid">
+                <div class="selector-item">
+                  <input type="radio" name="cakeWeight" id="weight05" value="0" data-name="0.5 kg (4-6 Servings)" checked>
+                  <label for="weight05" class="selector-label">
+                    <span>0.5 kg</span>
+                    <small class="text-muted">(4-6 Servings)</small>
+                  </label>
+                </div>
+                <div class="selector-item">
+                  <input type="radio" name="cakeWeight" id="weight1" value="20" data-name="1.0 kg (8-12 Servings)">
+                  <label for="weight1" class="selector-label">
+                    <span>1.0 kg</span>
+                    <small class="text-muted">(8-12 Servings)</small>
+                  </label>
+                </div>
+                <div class="selector-item">
+                  <input type="radio" name="cakeWeight" id="weight2" value="45" data-name="2.0 kg (16-24 Servings)">
+                  <label for="weight2" class="selector-label">
+                    <span>2.0 kg</span>
+                    <small class="text-muted">(16-24 Servings)</small>
+                  </label>
+                </div>
+                <div class="selector-item">
+                  <input type="radio" name="cakeWeight" id="weight3" value="90" data-name="3.0+ kg (30+ Servings)">
+                  <label for="weight3" class="selector-label">
+                    <span>3.0+ kg</span>
+                    <small class="text-muted">(30+ Servings)</small>
+                  </label>
+                </div>
+              </div>
+
+              <!-- 3. Sponge Flavor -->
+              <div class="option-group-title"><i class="fa-solid fa-stroopwafel"></i> 3. Select Sponge Flavor</div>
+              <div class="selector-grid">
+                <div class="selector-item">
+                  <input type="radio" name="cakeFlavorOpt" id="flavorVan" value="0" data-name="Madagascar Vanilla Bean" checked>
+                  <label for="flavorVan" class="selector-label">Vanilla Bean</label>
+                </div>
+                <div class="selector-item">
+                  <input type="radio" name="cakeFlavorOpt" id="flavorChoc" value="5" data-name="Belgian Dark Chocolate">
+                  <label for="flavorChoc" class="selector-label">Dark Chocolate</label>
+                </div>
+                <div class="selector-item">
+                  <input type="radio" name="cakeFlavorOpt" id="flavorRV" value="8" data-name="Classic Red Velvet">
+                  <label for="flavorRV" class="selector-label">Red Velvet</label>
+                </div>
+                <div class="selector-item">
+                  <input type="radio" name="cakeFlavorOpt" id="flavorBisc" value="10" data-name="Salted Caramel Biscoff">
+                  <label for="flavorBisc" class="selector-label">Caramel Biscoff</label>
+                </div>
+              </div>
+
+              <!-- 4. Frosting Style -->
+              <div class="option-group-title"><i class="fa-solid fa-paintbrush"></i> 4. Frosting & Finish Style</div>
+              <div class="selector-grid">
+                <div class="selector-item">
+                  <input type="radio" name="frostingOpt" id="frostSmooth" value="0" checked>
+                  <label for="frostSmooth" class="selector-label">Smooth Buttercream</label>
+                </div>
+                <div class="selector-item">
+                  <input type="radio" name="frostingOpt" id="frostNaked" value="0">
+                  <label for="frostNaked" class="selector-label">Semi-Naked Rustic</label>
+                </div>
+                <div class="selector-item">
+                  <input type="radio" name="frostingOpt" id="frostFondant" value="25">
+                  <label for="frostFondant" class="selector-label">Smooth Fondant</label>
+                </div>
+              </div>
+
+              <!-- 5. Luxury Add-ons -->
+              <div class="option-group-title"><i class="fa-solid fa-sparkles"></i> 5. Luxury Finishes & Add-ons</div>
+              <div class="d-flex flex-wrap gap-3">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" name="cakeAddon" value="12" id="addonGold">
+                  <label class="form-check-label text-main" for="addonGold">24K Edible Gold Leaf (+$12)</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" name="cakeAddon" value="18" id="addonFlowers">
+                  <label class="form-check-label text-main" for="addonFlowers">Fresh Sugar Flowers (+$18)</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" name="cakeAddon" value="10" id="addonMacarons">
+                  <label class="form-check-label text-main" for="addonMacarons">French Macarons Top (+$10)</label>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Right Side Live Price Summary Card -->
+            <div class="col-lg-4 d-flex flex-column justify-content-between">
+              <div class="calc-result-card h-100 d-flex flex-column justify-content-center align-items-center">
+                <!-- Interactive Cake Picture Preview -->
+                <div class="calc-cake-preview w-100 mb-3">
+                  <img src="image/344.jpg" alt="Custom Cake Preview" id="calcCakePreviewImg" class="calc-cake-preview-img">
+                </div>
+                <span class="calc-title-badge">Estimated Total Price</span>
+                <div class="calc-price" id="calcTotalPrice">$35</div>
+                <p class="calc-desc text-center mb-4">Price includes base ingredients, handcrafted piping, and luxury packaging box.</p>
+                <button type="button" class="btn btn-bakery-primary w-100 py-3" id="applyCalcToFormBtn">
+                  <i class="fa-solid fa-circle-check"></i> Apply To Order Form
+                </button>
+              </div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       7. SEASONAL SPECIALS & FESTIVE COLLECTIONS
+       ========================================== -->
+  <section id="seasonal" class="bg-surface">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle"><i class="fa-solid fa-holly-berry"></i> Limited Festive Edition</span>
+        <h2 class="section-title">Seasonal Specials</h2>
+        <p class="section-desc">Celebrate holidays and joyful festivals with our limited-edition themed bakes.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Special 1 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="seasonal-card">
+            <span class="seasonal-badge">Christmas Edition</span>
+            <div class="category-img-wrap">
+              <img src="image/cadcsdc.jpg" alt="Christmas Yule Log" loading="lazy">
+            </div>
+            <div class="category-body">
+              <h4>Traditional Bûche de Noël</h4>
+              <p>Rolled chocolate sponge filled with hazelnut praline cream, iced like a winter pine log.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold text-caramel">$55.00</span>
+                <a href="#contact" class="btn btn-bakery-secondary btn-sm">Pre-Order Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Special 2 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="seasonal-card">
+            <span class="seasonal-badge">Valentine's Day</span>
+            <div class="category-img-wrap">
+              <img src="image/casc.jpg" alt="Valentine Heart Cake" loading="lazy">
+            </div>
+            <div class="category-body">
+              <h4>Heart Strawberry Mousse</h4>
+              <p>Red mirror-glazed strawberry mousse with white chocolate heart center for your special someone.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold text-caramel">$48.00</span>
+                <a href="#contact" class="btn btn-bakery-secondary btn-sm">Pre-Order Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Special 3 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="seasonal-card">
+            <span class="seasonal-badge">Mother's Day</span>
+            <div class="category-img-wrap">
+              <img src="image/cascsac.jpg" alt="Floral Bouquet Cake" loading="lazy">
+            </div>
+            <div class="category-body">
+              <h4>Pastel Floral Bouquet Cake</h4>
+              <p>Hand-piped buttercream roses, lavender lemon sponge, and elderflower syrup infusion.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold text-caramel">$65.00</span>
+                <a href="#contact" class="btn btn-bakery-secondary btn-sm">Pre-Order Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       8. RESPONSIVE MASONRY GALLERY WITH LIGHTBOX
+       ========================================== -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle"><i class="fa-solid fa-camera-retro"></i> Visual Portfolio</span>
+        <h2 class="section-title">Bakery Photo Gallery</h2>
+        <p class="section-desc">Take a peak behind the scenes at our cakes, master bakers, and cozy boutique atmosphere.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item" data-aos="fade-up">
+          <a href="image/cascsacscsad.jpg" class="glightbox-gallery" data-gallery="bakery-gallery">
+            <img src="image/cascsacscsad.jpg" alt="Artisan Cake Decorating" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+              <h5>Custom Piping Art</h5>
+            </div>
+          </a>
+        </div>
+
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+          <a href="image/cdcc.jpg" class="glightbox-gallery" data-gallery="bakery-gallery">
+            <img src="image/cdcc.jpg" alt="Bakery Display Counter" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+              <h5>Boutique Counter</h5>
+            </div>
+          </a>
+        </div>
+
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+          <a href="image/csc.jpg" class="glightbox-gallery" data-gallery="bakery-gallery">
+            <img src="image/csc.jpg" alt="Fresh Cupcake Display" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+              <h5>Fresh Cupcakes</h5>
+            </div>
+          </a>
+        </div>
+
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+          <a href="image/csd.jpg" class="glightbox-gallery" data-gallery="bakery-gallery">
+            <img src="image/csd.jpg" alt="Baker At Work" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+              <h5>Bakers At Work</h5>
+            </div>
+          </a>
+        </div>
+
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+          <a href="image/csdcsd.jpg" class="glightbox-gallery" data-gallery="bakery-gallery">
+            <img src="image/csdcsd.jpg" alt="Gold Leaf Tier Cake" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+              <h5>Wedding Masterpiece</h5>
+            </div>
+          </a>
+        </div>
+
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="500">
+          <a href="image/csdvcsd.jpg" class="glightbox-gallery" data-gallery="bakery-gallery">
+            <img src="image/csdvcsd.jpg" alt="Pastry Tray" loading="lazy">
+            <div class="gallery-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+              <h5>Morning Pastry Tray</h5>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       9. TESTIMONIALS SLIDER
+       ========================================== -->
+  <section id="testimonials" class="bg-surface">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle"><i class="fa-solid fa-quote-left"></i> Customer Love</span>
+        <h2 class="section-title">Words From Sweet Lovers</h2>
+        <p class="section-desc">Read why hundreds of local families choose L'Étoile for their special moments.</p>
+      </div>
+
+      <div class="swiper testimonials-swiper" data-aos="fade-up">
+        <div class="swiper-wrapper">
+          <!-- Slide 1 -->
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="stars-rate">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-muted mb-4">"L'Étoile baked our 4-tier wedding cake. Not only was it visually stunning beyond belief, but the white chocolate raspberry flavor left our guests asking for seconds!"</p>
+              <div class="d-flex align-items-center gap-3">
+                <img src="image/dcsd.jpg" alt="Sophia M." class="testimonial-avatar" loading="lazy">
+                <div>
+                  <h6 class="mb-0 fw-bold">Sophia & James M.</h6>
+                  <small class="text-muted">Verified Wedding Order</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="stars-rate">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-muted mb-4">"The morning croissants here are as authentic as any I've tasted in Paris! Crunchy on the outside, buttery soft inside. My daily morning ritual!"</p>
+              <div class="d-flex align-items-center gap-3">
+                <img src="image/dcsdac.jpg" alt="David K." class="testimonial-avatar" loading="lazy">
+                <div>
+                  <h6 class="mb-0 fw-bold">David K.</h6>
+                  <small class="text-muted">Local Food Critic</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="stars-rate">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-muted mb-4">"Ordered a custom superhero theme cake for my son's 7th birthday. The design details were unbelievable and the chocolate biscoff sponge was so rich!"</p>
+              <div class="d-flex align-items-center gap-3">
+                <img src="image/dcsdcs.jpg" alt="Emily R." class="testimonial-avatar" loading="lazy">
+                <div>
+                  <h6 class="mb-0 fw-bold">Emily R.</h6>
+                  <small class="text-muted">Verified Birthday Order</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination mt-4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       10. FREQUENTLY ASKED QUESTIONS (FAQ)
+       ========================================== -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle"><i class="fa-solid fa-circle-question"></i> Help & Guidance</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-desc">Got questions about lead times, delivery, or custom orders? We've got answers.</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-9" data-aos="fade-up">
+          <div class="accordion accordion-bakery" id="bakeryFaqAccordion">
+            <!-- Q1 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                  How far in advance should I order a custom cake?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#bakeryFaqAccordion">
+                <div class="accordion-body">
+                  For celebration cakes (birthdays, anniversaries), we recommend placing your order 3 to 5 days in advance. For elaborate wedding cakes or large multi-tiered orders, we recommend booking 2 to 4 weeks in advance to secure your date.
+                </div>
+              </div>
+            </div>
+
+            <!-- Q2 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                  Do you offer gluten-free, eggless, or vegan cake options?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#bakeryFaqAccordion">
+                <div class="accordion-body">
+                  Yes! We have dedicated vegan chocolate sponges, gluten-free almond flour tarts, and 100% eggless vanilla sponges. Please specify your dietary preferences when submitting your custom order enquiry.
+                </div>
+              </div>
+            </div>
+
+            <!-- Q3 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                  Do you deliver custom cakes across the city?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#bakeryFaqAccordion">
+                <div class="accordion-body">
+                  Yes! We offer refrigerated, temperature-controlled doorstep delivery for all custom cakes. Pickup is also available directly from our boutique counter free of charge.
+                </div>
+              </div>
+            </div>
+
+            <!-- Q4 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                  Can I request a wedding cake tasting consultation?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#bakeryFaqAccordion">
+                <div class="accordion-body">
+                  Absolutely! We host private tasting sessions where couples can try up to 6 signature sponge and filling combinations alongside coffee or champagne.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       11. CONTACT & CUSTOM ENQUIRY STUDIO
+       ========================================== -->
+  <section id="contact" class="bg-surface">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle"><i class="fa-solid fa-paper-plane"></i> Get In Touch</span>
+        <h2 class="section-title">Contact & Custom Enquiry</h2>
+        <p class="section-desc">Submit your custom cake request or visit our boutique bakery shop today.</p>
+      </div>
+
+      <div class="row g-5">
+        <!-- Contact Info & Map Column -->
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="contact-info-card">
+            <h3 class="font-heading mb-4">Boutique Information</h3>
+            
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <h6 class="fw-bold mb-1">Bakery Address</h6>
+                <p class="text-muted mb-0">142 Artisan Boulevard, Sweet District, NY 10012</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <h6 class="fw-bold mb-1">Direct Phone & WhatsApp</h6>
+                <p class="text-muted mb-0">+1 (555) 839-2253</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <h6 class="fw-bold mb-1">Email Orders</h6>
+                <p class="text-muted mb-0">orders@letoilebakery.com</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+              <div>
+                <h6 class="fw-bold mb-1">Opening Hours</h6>
+                <p class="text-muted mb-0">Mon - Sat: 7:00 AM - 8:00 PM<br>Sun: 8:00 AM - 6:00 PM</p>
+              </div>
+            </div>
+
+            <!-- Styled Map Container -->
+            <div class="mt-4 border-radius-md overflow-hidden rounded-3 border">
+              <iframe title="Bakery Location Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.21770933221!2d-73.9982!3d40.7306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQzJzUwLjIiTiA3M8KwNTknNTMuNSJX!5e0!3m2!1sen!2sus!4v1650000000000!5m2!1sen!2sus" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- Custom Cake Enquiry Form Column -->
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="glass-card p-4 p-md-5">
+            <h3 class="font-heading mb-3">Request a Custom Cake Quote</h3>
+            <p class="text-muted mb-4">Fill out the details below and our head baker will get back to you within 2 hours with design concepts and confirmation.</p>
+
+            <form id="customEnquiryForm" class="needs-validation" novalidate>
+              <div class="row g-3">
+                <!-- 1. Full Name -->
+                <div class="col-md-6">
+                  <label for="enquiryName" class="form-label font-weight-500">Full Name *</label>
+                  <input type="text" class="form-control form-control-custom" id="enquiryName" placeholder="e.g. Charlotte Hayes" required>
+                  <div class="invalid-feedback">Please enter your full name.</div>
+                </div>
+
+                <!-- 2. Phone Number -->
+                <div class="col-md-6">
+                  <label for="enquiryPhone" class="form-label font-weight-500">Phone / WhatsApp *</label>
+                  <input type="tel" class="form-control form-control-custom" id="enquiryPhone" placeholder="+1 (555) 000-0000" required>
+                  <div class="invalid-feedback">Please enter a valid phone number.</div>
+                </div>
+
+                <!-- 3. Email Address -->
+                <div class="col-md-6">
+                  <label for="enquiryEmail" class="form-label font-weight-500">Email Address *</label>
+                  <input type="email" class="form-control form-control-custom" id="enquiryEmail" placeholder="charlotte@example.com" required>
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+
+                <!-- 4. Occasion -->
+                <div class="col-md-6">
+                  <label for="enquiryOccasion" class="form-label font-weight-500">Occasion *</label>
+                  <select class="form-select form-select-custom" id="enquiryOccasion" required>
+                    <option value="" selected disabled>Select Occasion</option>
+                    <option value="Birthday">Birthday Celebration</option>
+                    <option value="Wedding">Wedding / Engagement</option>
+                    <option value="Anniversary">Anniversary</option>
+                    <option value="Kids Party">Kids Theme Party</option>
+                    <option value="Corporate">Corporate Event</option>
+                    <option value="Other">Other Celebration</option>
+                  </select>
+                  <div class="invalid-feedback">Please choose an occasion.</div>
+                </div>
+
+                <!-- 5. Cake Flavor -->
+                <div class="col-md-6">
+                  <label for="enquiryFlavor" class="form-label font-weight-500">Preferred Cake Flavor</label>
+                  <input type="text" class="form-control form-control-custom" id="enquiryFlavor" placeholder="e.g. Belgian Dark Chocolate">
+                </div>
+
+                <!-- 6. Cake Size / Weight -->
+                <div class="col-md-6">
+                  <label for="enquirySize" class="form-label font-weight-500">Cake Weight / Tiers</label>
+                  <input type="text" class="form-control form-control-custom" id="enquirySize" placeholder="e.g. 1.0 kg (8-12 Servings)">
+                </div>
+
+                <!-- 7. Number of Servings -->
+                <div class="col-md-6">
+                  <label for="enquiryServings" class="form-label font-weight-500">Expected Guest Count</label>
+                  <input type="number" class="form-control form-control-custom" id="enquiryServings" placeholder="e.g. 25 guests" min="1">
+                </div>
+
+                <!-- 8. Preferred Pickup Date -->
+                <div class="col-md-6">
+                  <label for="enquiryDate" class="form-label font-weight-500">Pickup / Delivery Date *</label>
+                  <input type="date" class="form-control form-control-custom" id="enquiryDate" required>
+                  <div class="invalid-feedback">Please select a pickup date.</div>
+                </div>
+
+                <!-- 9. Preferred Pickup Time -->
+                <div class="col-md-6">
+                  <label for="enquiryTime" class="form-label font-weight-500">Preferred Time</label>
+                  <input type="time" class="form-control form-control-custom" id="enquiryTime">
+                </div>
+
+                <!-- 10. Estimated Budget -->
+                <div class="col-md-6">
+                  <label for="enquiryBudget" class="form-label font-weight-500">Estimated Budget ($)</label>
+                  <input type="text" class="form-control form-control-custom" id="enquiryBudget" placeholder="e.g. $85">
+                </div>
+
+                <!-- 11. Special Instructions -->
+                <div class="col-12">
+                  <label for="enquiryNotes" class="form-label font-weight-500">Special Instructions / Theme Description</label>
+                  <textarea class="form-control form-control-custom" id="enquiryNotes" rows="3" placeholder="Describe your theme colors, cake message text, or dietary restrictions..."></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="col-12 mt-4">
+                  <button type="submit" class="btn btn-bakery-primary w-100 py-3">
+                    <i class="fa-solid fa-paper-plane"></i> Request a Custom Cake Quote
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       12. FOOTER
+       ========================================== -->
+  <footer class="footer-bakery">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <!-- Brand Bio -->
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <a class="navbar-brand-logo mb-3" href="#hero">
+              <div class="logo-icon"><i class="fa-solid fa-cake-candles"></i></div>
+              <div class="logo-text">L'Étoile <span>Bakery</span></div>
+            </a>
+            <p class="text-muted mt-3">An artisan boutique bakery crafting luxury custom cakes, fresh croissants, and gourmet desserts using 100% natural organic ingredients.</p>
+          </div>
+          <div class="d-flex align-items-center mt-4">
+            <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="footer-social-link" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="#" class="footer-social-link" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-6 col-lg-2">
+          <h5 class="font-heading mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="#about" class="text-muted text-decoration-none">About Us</a></li>
+            <li class="mb-2"><a href="#categories" class="text-muted text-decoration-none">Cake Menu</a></li>
+            <li class="mb-2"><a href="#fresh-bakes" class="text-muted text-decoration-none">Fresh Bakes</a></li>
+            <li class="mb-2"><a href="#custom-orders" class="text-muted text-decoration-none">Custom Studio</a></li>
+            <li class="mb-2"><a href="#seasonal" class="text-muted text-decoration-none">Seasonal Specials</a></li>
+          </ul>
+        </div>
+
+        <!-- Opening Hours -->
+        <div class="col-6 col-lg-3">
+          <h5 class="font-heading mb-3">Boutique Hours</h5>
+          <ul class="list-unstyled text-muted">
+            <li class="mb-2">Monday - Friday: 7am - 8pm</li>
+            <li class="mb-2">Saturday: 7am - 9pm</li>
+            <li class="mb-2">Sunday: 8am - 6pm</li>
+            <li class="mb-2"><strong class="text-caramel">Fresh Batch Times:</strong> 7am, 12pm, 4pm</li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="col-lg-3">
+          <h5 class="font-heading mb-3">Sweet Newsletter</h5>
+          <p class="text-muted small">Subscribe to receive exclusive secret menu alerts and holiday pre-order discounts!</p>
+          <div class="input-group mb-3">
+            <input type="email" class="form-control form-control-custom" placeholder="Your email..." aria-label="Your email">
+            <button class="btn btn-bakery-primary px-3" type="button"><i class="fa-solid fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-light opacity-25">
+
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-3 text-muted small">
+        <p class="mb-2 mb-sm-0">© 2026 L'Étoile Artisan Bakery. All Rights Reserved.</p>
+        <p class="mb-0">Crafted with passion for luxury cake enthusiasts.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       FLOATING ACTIONS
+       ========================================== -->
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/15558392253?text=Hello!%20I%20would%20like%20to%20order%20a%20custom%20cake." class="floating-whatsapp" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Order Confirmation Modal -->
+  <div class="modal fade" id="orderSuccessModal" tabindex="-1" aria-labelledby="orderSuccessModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-content-custom text-center">
+        <div class="modal-body p-4">
+          <div class="fs-1 text-gold mb-3"><i class="fa-solid fa-circle-check"></i></div>
+          <h3 class="font-heading text-chocolate mb-2">Enquiry Received!</h3>
+          <p class="text-muted">Thank you for submitting your custom cake quote request. Our head pastry chef will review your design specifications and contact you shortly.</p>
+          <div class="p-3 bg-surface-secondary rounded-3 border my-3">
+            <small class="text-muted d-block">Your Order Reference Code:</small>
+            <strong class="fs-4 text-caramel" id="modalOrderRef">#BAKE-2026-8942</strong>
+          </div>
+          <button type="button" class="btn btn-bakery-primary w-100" data-bs-dismiss="modal">Close & Continue Browsing</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       SCRIPTS
+       ========================================== -->
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/bootstrap.bundle.min.js"></script>
+
+  <!-- Swiper.js JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- GLightbox JS -->
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
+  <!-- AOS Animations JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      AOS.init({
+        duration: 800,
+        easing: 'ease-out-cubic',
+        once: true,
+        offset: 50
+      });
+    });
+  </script>
+
+  <!-- Custom Main JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
