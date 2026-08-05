@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A2E16"/>
+      <stop offset="100%" stop-color="#2D1A0B"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7E4AD"/>
+      <stop offset="50%" stop-color="#D9A441"/>
+      <stop offset="100%" stop-color="#B88225"/>
+    </linearGradient>
+    <linearGradient id="creamGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF8F0"/>
+    </linearGradient>
+    <linearGradient id="flameGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#FF6B35"/>
+      <stop offset="50%" stop-color="#F7C548"/>
+      <stop offset="100%" stop-color="#FFF5B8"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background Circular Badge -->
+  <circle cx="256" cy="256" r="240" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="16" />
+  <circle cx="256" cy="256" r="218" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-dasharray="10 8" opacity="0.6" />
+
+  <!-- Cake Platter -->
+  <path d="M110 380 Q256 408 402 380 L410 395 Q256 428 102 395 Z" fill="url(#goldGrad)" />
+
+  <!-- Bottom Cake Layer -->
+  <path d="M136 315 C136 315 130 375 256 375 C382 375 376 315 376 315 Z" fill="#6B4423" stroke="url(#goldGrad)" stroke-width="4" />
+  
+  <!-- Middle Cream Frosting Layer -->
+  <path d="M132 315 Q160 333 190 315 Q220 333 256 315 Q290 333 322 315 Q350 333 380 315 L378 292 C378 292 320 282 256 282 C192 282 134 292 134 292 Z" fill="url(#creamGrad)" />
+
+  <!-- Top Cake Layer -->
+  <path d="M152 250 C152 250 148 292 256 292 C364 292 360 250 360 250 Z" fill="#C98A4B" stroke="url(#goldGrad)" stroke-width="3" />
+
+  <!-- Frosting Drips / Top Cream -->
+  <path d="M150 250 Q175 268 200 250 Q228 270 256 250 Q284 270 312 250 Q337 268 362 250 C362 235 320 220 256 220 C192 220 150 235 150 250 Z" fill="url(#creamGrad)" />
+  
+  <!-- Bakery Star Emblem (L'Étoile) -->
+  <path d="M256 115 L264 135 L285 135 L268 147 L274 167 L256 154 L238 167 L244 147 L227 135 L248 135 Z" fill="url(#goldGrad)" filter="url(#glow)" />
+  
+  <!-- Candle -->
+  <rect x="249" y="170" width="14" height="42" rx="4" fill="url(#creamGrad)" stroke="url(#goldGrad)" stroke-width="2" />
+  <line x1="256" y1="170" x2="256" y2="158" stroke="#4A2E16" stroke-width="3" stroke-linecap="round" />
+  
+  <!-- Candle Flame -->
+  <path d="M256 130 C245 144 247 156 256 160 C265 156 267 144 256 130 Z" fill="url(#flameGrad)" filter="url(#glow)" />
+
+  <!-- Sparkles -->
+  <path d="M165 175 L168 183 L176 186 L168 189 L165 197 L162 189 L154 186 L162 183 Z" fill="url(#goldGrad)" opacity="0.85" />
+  <path d="M347 175 L350 183 L358 186 L350 189 L347 197 L344 189 L336 186 L344 183 Z" fill="url(#goldGrad)" opacity="0.85" />
+</svg>

@@ -288,6 +288,25 @@ function initThreeDHeroCake() {
 
   animate();
 
+  // 3D Card Tilt Mouse Interaction
+  const cakeWrap = document.getElementById('hero3dCakeWrap');
+  if (cakeWrap && container) {
+    container.addEventListener('mousemove', (e) => {
+      const rect = container.getBoundingClientRect();
+      const x = e.clientX - rect.left - rect.width / 2;
+      const y = e.clientY - rect.top - rect.height / 2;
+
+      const tiltX = -(y / (rect.height / 2)) * 15;
+      const tiltY = (x / (rect.width / 2)) * 15;
+
+      cakeWrap.style.transform = `rotateX(${tiltX}deg) rotateY(${tiltY}deg) scale(1.03)`;
+    });
+
+    container.addEventListener('mouseleave', () => {
+      cakeWrap.style.transform = `rotateX(0deg) rotateY(0deg) scale(1)`;
+    });
+  }
+
   // Handle Window Resize
   window.addEventListener('resize', () => {
     camera.aspect = container.clientWidth / container.clientHeight;
