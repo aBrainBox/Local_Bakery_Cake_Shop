@@ -661,7 +661,7 @@ function initScrollEffects() {
   const backToTopBtn = document.getElementById('backToTopBtn');
   const navLinks = document.querySelectorAll('.nav-link-custom');
 
-  // Find all valid sections that correspond to navigation links
+  // Find all valid sections and sort them strictly by DOM vertical offsetTop (top to bottom)
   const navSections = Array.from(navLinks)
     .map(link => {
       const href = link.getAttribute('href');
@@ -671,7 +671,8 @@ function initScrollEffects() {
       }
       return null;
     })
-    .filter(Boolean);
+    .filter(Boolean)
+    .sort((a, b) => a.element.offsetTop - b.element.offsetTop);
 
   function updateActiveLink() {
     // 1. Navbar scrolled style
@@ -718,16 +719,42 @@ function initScrollEffects() {
   window.addEventListener('scroll', updateActiveLink);
   updateActiveLink(); // Run once on init
 
-  // Auto-close mobile navbar drawer when a navigation link is clicked
-  navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-      const navbarCollapse = document.getElementById('bakeryNavbar');
-      if (navbarCollapse && navbarCollapse.classList.contains('show')) {
-        if (typeof bootstrap !== 'undefined' && bootstrap.Collapse) {
-          const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse) || new bootstrap.Collapse(navbarCollapse);
-          bsCollapse.hide();
-        } else {
-          navbarCollapse.classList.remove('show');
+  // Smooth scroll and auto-close mobile drawer on link click
+  const anchorLinks = document.querySelectorAll('a[href^="#"]');
+  anchorLinks.forEach(link => {
+    link.addEventListener('click', (e) => {
+      const href = link.getAttribute('href');
+      if (href && href.length > 1 && href.startsWith('#')) {
+        const targetEl = document.querySelector(href);
+        if (targetEl) {
+          e.preventDefault();
+          const navHeight = navbar ? navbar.offsetHeight : 80;
+          const targetPosition = targetEl.getBoundingClientRect().top + window.pageYOffset - navHeight + 5;
+
+          window.scrollTo({
+            top: Math.max(0, targetPosition),
+            behavior: 'smooth'
+          });
+
+          // Highlight matching navbar link immediately
+          const matchingNavLink = Array.from(navLinks).find(l => l.getAttribute('href') === href);
+          if (matchingNavLink) {
+            navLinks.forEach(l => l.classList.remove('active'));
+            matchingNavLink.classList.add('active');
+          }
+
+          // Auto-close mobile navbar collapse drawer
+          const navbarCollapse = document.getElementById('bakeryNavbar');
+          if (navbarCollapse && navbarCollapse.classList.contains('show')) {
+            navbarCollapse.classList.remove('show');
+            const toggler = document.querySelector('.navbar-toggler');
+            if (toggler) {
+              toggler.setAttribute('aria-expanded', 'false');
+              toggler.classList.remove('active');
+              const icon = toggler.querySelector('i');
+              if (icon) icon.className = 'fa-solid fa-bars-staggered fs-2';
+            }
+          }
         }
       }
     });

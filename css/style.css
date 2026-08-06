@@ -481,8 +481,10 @@ section {
 .navbar-brand-logo {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   text-decoration: none;
+  white-space: nowrap !important;
+  flex-shrink: 0;
 }
 
 .logo-icon {
@@ -496,6 +498,7 @@ section {
   color: #FFFFFF;
   font-size: 1.3rem;
   box-shadow: 0 4px 15px rgba(201, 138, 75, 0.3);
+  flex-shrink: 0;
 }
 
 .logo-text {
@@ -504,11 +507,16 @@ section {
   font-weight: 700;
   color: var(--text-main);
   line-height: 1;
+  white-space: nowrap !important;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
 }
 
 .logo-text span {
   color: var(--color-caramel);
   font-style: italic;
+  white-space: nowrap !important;
 }
 
 .navbar-bakery .navbar-nav .nav-link-custom {
@@ -665,9 +673,15 @@ section {
   text-align: right;
 }
 
+[dir="rtl"] .navbar-bakery .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
 [dir="rtl"] .navbar-brand-logo {
   margin-right: 0 !important;
-  margin-left: auto !important;
+  margin-left: 0 !important;
 }
 
 [dir="rtl"] .logo-text {
@@ -675,13 +689,15 @@ section {
 }
 
 [dir="rtl"] .navbar-nav {
+  margin-left: auto !important;
+  margin-right: auto !important;
   padding-right: 0 !important;
   padding-left: 0 !important;
 }
 
 [dir="rtl"] .nav-actions-wrapper {
   margin-left: 0 !important;
-  margin-right: auto !important;
+  margin-right: 0 !important;
 }
 
 @media (max-width: 1199.98px) {
@@ -700,6 +716,27 @@ section {
 [dir="rtl"] .seasonal-badge {
   right: auto;
   left: 15px;
+}
+
+/* RTL FAQ Accordion Fixes */
+[dir="rtl"] #bakeryFaqAccordion .accordion-button {
+  text-align: right;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  direction: rtl;
+  unicode-bidi: plaintext;
+}
+
+[dir="rtl"] #bakeryFaqAccordion .accordion-button::after {
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+[dir="rtl"] #bakeryFaqAccordion .accordion-body {
+  text-align: right;
+  direction: rtl;
+  unicode-bidi: plaintext;
 }
 
 /* --------------------------------------------------------------------------
@@ -856,6 +893,32 @@ section {
     padding: 10px 14px;
     justify-content: center;
   }
+
+  .hero-stats {
+    justify-content: space-around;
+    gap: 15px 10px;
+    width: 100%;
+    margin-top: 25px;
+    padding-top: 20px;
+  }
+
+  .stat-item {
+    flex: 1 1 30%;
+    min-width: 90px;
+    text-align: center;
+  }
+
+  .stat-item h4 {
+    font-size: 1.6rem;
+    white-space: nowrap;
+    text-align: center;
+  }
+
+  .stat-item p {
+    font-size: 0.72rem;
+    letter-spacing: 0.5px;
+    text-align: center;
+  }
 }
 
 /* Hero 3D Canvas Container */
@@ -941,12 +1004,22 @@ section {
   color: var(--color-gold);
 }
 
+section {
+  scroll-margin-top: 85px;
+}
+
 .hero-stats {
   display: flex;
-  gap: 40px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 30px;
   margin-top: 40px;
   padding-top: 30px;
   border-top: 1px solid var(--border-light);
+}
+
+.stat-item {
+  text-align: center;
 }
 
 .stat-item h4 {
@@ -954,6 +1027,8 @@ section {
   font-weight: 700;
   color: var(--color-caramel);
   margin: 0;
+  white-space: nowrap;
+  text-align: center;
 }
 
 .stat-item p {
@@ -963,6 +1038,7 @@ section {
   text-transform: uppercase;
   letter-spacing: 1px;
   font-weight: 500;
+  text-align: center;
 }
 
 /* --------------------------------------------------------------------------
@@ -1113,7 +1189,7 @@ section {
   flex-grow: 1;
 }
 
-.category-body .btn {
+.category-body > .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1125,13 +1201,29 @@ section {
   width: 100%;
 }
 
-@media (max-width: 991.98px) {
-  .category-body .btn {
-    white-space: normal;
-    min-height: 54px;
-    font-size: 0.85rem;
-    padding: 10px 14px;
-  }
+.category-body .d-flex {
+  gap: 12px;
+  width: 100%;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.category-body .d-flex .btn {
+  width: auto !important;
+  min-height: auto !important;
+  padding: 8px 16px !important;
+  font-size: 0.85rem !important;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.category-body .d-flex span {
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
 }
 
 /* --------------------------------------------------------------------------
@@ -1496,7 +1588,7 @@ section {
   background: var(--surface-primary);
   border: 1px solid var(--border-light);
   position: relative;
-  transition: all var(--transition-normal);
+  transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.4s ease, border-color 0.4s ease;
   height: 100% !important;
   display: flex;
   flex-direction: column;
@@ -1504,9 +1596,69 @@ section {
 }
 
 .seasonal-card:hover {
-  transform: translateY(-6px);
-  border-color: var(--color-strawberry);
-  box-shadow: var(--shadow-md);
+  transform: translateY(-8px) scale(1.015);
+  border-color: var(--color-gold);
+  box-shadow: 0 18px 35px -8px rgba(217, 164, 65, 0.3);
+}
+
+.category-img-wrap {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 260px;
+}
+
+.category-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.seasonal-card:hover .category-img-wrap img {
+  transform: scale(1.08);
+}
+
+.category-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(43, 29, 14, 0.55);
+  backdrop-filter: blur(3px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  gap: 8px;
+}
+
+.category-img-wrap:hover .category-overlay {
+  opacity: 1;
+}
+
+.category-overlay i {
+  font-size: 1.8rem;
+  color: var(--color-gold);
+  transform: translateY(10px);
+  transition: transform 0.35s ease;
+}
+
+.category-overlay span {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transform: translateY(10px);
+  transition: transform 0.35s ease 0.05s;
+}
+
+.category-img-wrap:hover .category-overlay i,
+.category-img-wrap:hover .category-overlay span {
+  transform: translateY(0);
 }
 
 .seasonal-badge {
@@ -1522,16 +1674,51 @@ section {
   z-index: 2;
 }
 
+.pulse-badge {
+  background: #2C3E50 !important;
+  animation: badgePulse 2.5s infinite ease-in-out;
+}
+
+.pulse-badge-heart {
+  background: var(--color-strawberry) !important;
+  animation: heartPulse 1.8s infinite ease-in-out;
+}
+
+@keyframes badgePulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(44, 62, 80, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(44, 62, 80, 0);
+  }
+}
+
+@keyframes heartPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(224, 75, 96, 0.6);
+  }
+  50% {
+    transform: scale(1.04);
+    box-shadow: 0 0 0 9px rgba(224, 75, 96, 0);
+  }
+}
+
 /* --------------------------------------------------------------------------
    12. MASONRY GALLERY & LIGHTBOX
    -------------------------------------------------------------------------- */
 .gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
   gap: 20px;
 }
 
 .gallery-item {
+  flex: 1 1 280px;
+  max-width: 380px;
+  min-width: 280px;
   position: relative;
   border-radius: var(--radius-md);
   overflow: hidden;
