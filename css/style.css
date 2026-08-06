@@ -681,7 +681,7 @@ section {
 
 [dir="rtl"] .navbar-brand-logo {
   margin-right: 0 !important;
-  margin-left: 0 !important;
+  margin-left: 1.75rem !important;
 }
 
 [dir="rtl"] .logo-text {
@@ -704,6 +704,11 @@ section {
   [dir="rtl"] .navbar-toggler {
     margin-right: auto !important;
     margin-left: 0 !important;
+  }
+
+  [dir="rtl"] .navbar-brand-logo {
+    margin-left: 1rem !important;
+    margin-right: 0 !important;
   }
 }
 
