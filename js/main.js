@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Initialize all interactive modules
   initThemeToggle();
   initRtlToggle();
+  initMobileNavbar();
   initThreeDHeroCake();
   initCakePriceCalculator();
   initFreshBatchTimer();
@@ -13,8 +14,106 @@ document.addEventListener('DOMContentLoaded', () => {
   initSwiperSlider();
   initGLightbox();
   initEnquiryForm();
+  initFaqAccordion();
   initScrollEffects();
 });
+
+/* --------------------------------------------------------------------------
+   FAQ ACCORDION DROPDOWN TOGGLE
+   -------------------------------------------------------------------------- */
+function initFaqAccordion() {
+  const faqButtons = document.querySelectorAll('#bakeryFaqAccordion .accordion-button');
+  if (!faqButtons.length) return;
+
+  faqButtons.forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const targetId = btn.getAttribute('data-bs-target');
+      if (!targetId) return;
+
+      const targetCollapse = document.querySelector(targetId);
+      if (!targetCollapse) return;
+
+      const isShowing = targetCollapse.classList.contains('show');
+
+      // Close all accordion panels in bakeryFaqAccordion
+      const allCollapses = document.querySelectorAll('#bakeryFaqAccordion .accordion-collapse');
+      const allButtons = document.querySelectorAll('#bakeryFaqAccordion .accordion-button');
+
+      allCollapses.forEach(c => c.classList.remove('show'));
+      allButtons.forEach(b => {
+        b.classList.add('collapsed');
+        b.setAttribute('aria-expanded', 'false');
+      });
+
+      // Toggle current panel
+      if (!isShowing) {
+        targetCollapse.classList.add('show');
+        btn.classList.remove('collapsed');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+}
+
+/* --------------------------------------------------------------------------
+   0. MOBILE HAMBURGER MENU TOGGLE
+   -------------------------------------------------------------------------- */
+function initMobileNavbar() {
+  const toggler = document.querySelector('.navbar-toggler');
+  const collapseEl = document.getElementById('bakeryNavbar');
+  if (!toggler || !collapseEl) return;
+
+  const icon = toggler.querySelector('i');
+
+  toggler.addEventListener('click', (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+
+    const isExpanded = collapseEl.classList.contains('show');
+
+    if (isExpanded) {
+      collapseEl.classList.remove('show');
+      toggler.setAttribute('aria-expanded', 'false');
+      toggler.classList.remove('active');
+      if (icon) {
+        icon.className = 'fa-solid fa-bars-staggered fs-2';
+      }
+    } else {
+      collapseEl.classList.add('show');
+      toggler.setAttribute('aria-expanded', 'true');
+      toggler.classList.add('active');
+      if (icon) {
+        icon.className = 'fa-solid fa-xmark fs-2';
+      }
+    }
+  });
+
+  // Close menu when clicking anywhere outside
+  document.addEventListener('click', (e) => {
+    if (collapseEl.classList.contains('show') && !collapseEl.contains(e.target) && !toggler.contains(e.target)) {
+      collapseEl.classList.remove('show');
+      toggler.setAttribute('aria-expanded', 'false');
+      toggler.classList.remove('active');
+      if (icon) {
+        icon.className = 'fa-solid fa-bars-staggered fs-2';
+      }
+    }
+  });
+
+  // Close menu when clicking any nav link inside
+  const menuItems = collapseEl.querySelectorAll('.nav-link-custom, .btn-bakery-primary');
+  menuItems.forEach(link => {
+    link.addEventListener('click', () => {
+      collapseEl.classList.remove('show');
+      toggler.setAttribute('aria-expanded', 'false');
+      toggler.classList.remove('active');
+      if (icon) {
+        icon.className = 'fa-solid fa-bars-staggered fs-2';
+      }
+    });
+  });
+}
 
 /* --------------------------------------------------------------------------
    1. DARK / LIGHT THEME TOGGLE & RTL TOGGLE
@@ -561,9 +660,20 @@ function initScrollEffects() {
   const navbar = document.querySelector('.navbar-bakery');
   const backToTopBtn = document.getElementById('backToTopBtn');
   const navLinks = document.querySelectorAll('.nav-link-custom');
-  const sections = document.querySelectorAll('section[id]');
 
-  window.addEventListener('scroll', () => {
+  // Find all valid sections that correspond to navigation links
+  const navSections = Array.from(navLinks)
+    .map(link => {
+      const href = link.getAttribute('href');
+      if (href && href.startsWith('#')) {
+        const target = document.querySelector(href);
+        if (target) return { id: href.substring(1), element: target, link: link };
+      }
+      return null;
+    })
+    .filter(Boolean);
+
+  function updateActiveLink() {
     // 1. Navbar scrolled style
     if (window.scrollY > 80) {
       if (navbar) navbar.classList.add('scrolled');
@@ -573,24 +683,54 @@ function initScrollEffects() {
       if (backToTopBtn) backToTopBtn.classList.remove('visible');
     }
 
-    // 2. Active section ScrollSpy
-    let currentSectionId = '';
-    sections.forEach(section => {
-      const sectionTop = section.offsetTop - 120;
-      const sectionHeight = section.offsetHeight;
-      if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
-        currentSectionId = section.getAttribute('id');
+    // 2. Robust Active section ScrollSpy for navbar links
+    const scrollPosition = window.scrollY + 160;
+    const isAtBottom = (window.innerHeight + window.scrollY) >= (document.body.offsetHeight - 50);
+
+    let activeNavSection = null;
+
+    if (isAtBottom && navSections.length > 0) {
+      activeNavSection = navSections[navSections.length - 1];
+    } else {
+      for (let i = 0; i < navSections.length; i++) {
+        const sec = navSections[i];
+        const top = sec.element.offsetTop;
+        const nextSec = navSections[i + 1];
+        const bottom = nextSec ? nextSec.element.offsetTop : document.body.offsetHeight;
+
+        if (scrollPosition >= top && scrollPosition < bottom) {
+          activeNavSection = sec;
+          break;
+        }
+      }
+    }
+
+    if (!activeNavSection && navSections.length > 0 && window.scrollY < 200) {
+      activeNavSection = navSections[0];
+    }
+
+    if (activeNavSection) {
+      navLinks.forEach(link => link.classList.remove('active'));
+      activeNavSection.link.classList.add('active');
+    }
+  }
+
+  window.addEventListener('scroll', updateActiveLink);
+  updateActiveLink(); // Run once on init
+
+  // Auto-close mobile navbar drawer when a navigation link is clicked
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      const navbarCollapse = document.getElementById('bakeryNavbar');
+      if (navbarCollapse && navbarCollapse.classList.contains('show')) {
+        if (typeof bootstrap !== 'undefined' && bootstrap.Collapse) {
+          const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse) || new bootstrap.Collapse(navbarCollapse);
+          bsCollapse.hide();
+        } else {
+          navbarCollapse.classList.remove('show');
+        }
       }
     });
-
-    if (currentSectionId) {
-      navLinks.forEach(link => {
-        link.classList.remove('active');
-        if (link.getAttribute('href') === `#${currentSectionId}`) {
-          link.classList.add('active');
-        }
-      });
-    }
   });
 
   if (backToTopBtn) {
